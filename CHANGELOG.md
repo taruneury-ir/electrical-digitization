@@ -1,6 +1,15 @@
 # Electrical Engineering Suite — change log
 
-App version V3.11 · service-worker cache `electrical-tools-gh-v3-7-0`
+App version V3.12 · service-worker cache `electrical-tools-gh-v3-12-0`
+
+## V3.12 — consistent controls and a reworked Sensitivity tab
+- The Calculate button is now the calculator icon used in Cable Sizing, in every tool.
+- Cable Library sits last in the navigation, after History, in the tools that carry it.
+- Sensitivity is now a top step in the navigation, directly after Results, and is off the bottom bar in all five tools that have it.
+- Motor Starting: the starting method is a 2×2 button group instead of a slider, and shows the resulting start multiple.
+- Short Circuit: each motor group takes a tag, defaulted to M-<board>, shown on the board card, the single-line diagram and the report.
+- Short Circuit Sensitivity: the c factor is three segmented buttons (1.0 / 1.05 / 1.1) with a note on when each applies.
+- Transient Sensitivity rebuilt: machines in service, inertia, droop, governor time constant and total load shed removed. Added MW per shedding stage, a frequency setting per stage (0.1 Hz steps, ±4 Hz), load application timing and load rejection timing, all as live sliders.
 
 ## V3.11 — coordination guidance, flow diagrams and the chart on reports
 - Protection Coordination: both PDF reports (detailed and 1-page) now carry the time-current chart with its legend, so the printed study shows the curves it judges.
