@@ -3,10 +3,17 @@ branch: main
 path: docs/
 
 ## Last sync
-date: 2026-11-14T00:00:00Z
+date: 2026-11-16T00:00:00Z
 commit: (unknown — repository not connected)
 
 ### Updated in this project
+- App version V3.13; service-worker cache `electrical-tools-gh-v3-13-0`.
+- Cable Sizing Sensitivity rebuilt: headroom bars, a solved "how far before it fails" table ranked tightest-first, and one slider at a time via a chip row.
+- Breaking-point search memoised off the entered case; slider drag cost down from 64 ms to 5.5 ms per frame.
+- Help calculation-flow diagram no longer collapses, in both Help surfaces, for all eleven tools.
+
+## Sync history
+### Updated in this project (V3.12 and earlier)
 - App version V3.12; service-worker cache `electrical-tools-gh-v3-12-0`. Deploy bundle rebuilt (docs/app.html, deploy/app.html).
 - Calculator icon replaces the Calculate button in every tool; Cable Library moved to the last navigation position.
 - Sensitivity promoted to a top navigation step after Results and removed from the bottom bar in all five tools that carry it.

@@ -1,6 +1,15 @@
 # Electrical Engineering Suite — change log
 
-App version V3.12 · service-worker cache `electrical-tools-gh-v3-12-0`
+App version V3.13 · service-worker cache `electrical-tools-gh-v3-13-0`
+
+## V3.13 — Sensitivity rebuilt in Cable Sizing, Help flow diagram fixed
+- Cable Sizing Sensitivity reworked. Headroom bars replace the PASS/FAIL tags, showing how much of each check's allowance the design has used.
+- New "How far before it fails" table: each entered input is solved on its own up to twice its value (+25 °C for temperature) and reports the value at which a check gives way, and which check that is. Sorted tightest first, so the binding constraint reads at the top.
+- The six sliders collapse to a chip row with one slider shown at a time, ranked by the same margin. The breaking-point search is computed from the entered case and memoised, so dragging a slider no longer re-runs it.
+- Accent colours carry their own fallback values, so headroom bars and the selected chip still paint if the design-system stylesheet fails to load.
+- Help: the calculation flow diagram no longer collapses — box text stayed inside its border, step numbers align to the first line of a wrapped label, and the last step is no longer clipped. Applies to every tool's flow in both Help surfaces.
+
+Sensitivity in Short Circuit, Motor Starting, Transient and Volt Drop is unchanged in this release.
 
 ## V3.12 — consistent controls and a reworked Sensitivity tab
 - The Calculate button is now the calculator icon used in Cable Sizing, in every tool.
