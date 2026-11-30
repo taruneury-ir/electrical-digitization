@@ -1,6 +1,11 @@
 # Electrical Engineering Suite — change log
 
-App version V3.13 · service-worker cache `electrical-tools-gh-v3-13-0`
+App version V3.14 · service-worker cache `electrical-tools-gh-v3-14-0`
+
+## V3.14 — Lug and gland library, Cable Tray Sizing
+- New "Lugs & Glands" library. Pick armoured or un-armoured and a core group, then each cable row expands to the lugs and the gland for that cable: lug bore, palm width, length and stud options, and the gland's double-compression weatherproof and flameproof codes, entry thread, single-compression heavy and medium duty codes and nipple entry. Gland data is transcribed from the COMET cable gland catalogue; lugs follow DIN 46235. Each table exports to Excel.
+- New tool: Cable Tray Sizing (rough estimation). Cable groups are added three ways — picked from the cable library by cores × size with the overall diameter looked up, entered by diameter, or counted by size band. Cables are laid in a single layer per cl. 5.2.2.1 of the cable sizing guideline, touching or at 1 De spacing per group.
+- Tray results give the required width and the nearest standard tray (100 to 900 mm), occupancy of the usable width against the spare line, the number of trays and tier spacing when one tray will not hold the layer, and a load-per-metre check against the allowable load at the chosen support span. Exports to Excel.
 
 ## V3.13 — Sensitivity rebuilt in Cable Sizing, Help flow diagram fixed
 - Cable Sizing Sensitivity reworked. Headroom bars replace the PASS/FAIL tags, showing how much of each check's allowance the design has used.
