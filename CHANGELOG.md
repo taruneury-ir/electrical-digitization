@@ -1,6 +1,29 @@
 # Electrical Engineering Suite — change log
 
-App version V3.14 · service-worker cache `electrical-tools-gh-v3-14-0`
+App version V3.18 · service-worker cache `electrical-tools-gh-v3-18-0`
+
+## V3.18 — Tray cross-section
+- The Trays section now opens with a scaled cross-section looking along the route: the wall, the side rails, each cable drawn at its real diameter in its real position, stacked tiers, the wall clearance and the tier spacing. Spaced groups show the one-diameter gap between cables.
+
+## V3.17 — Trays breakdown, Light theme removed
+- Cable Tray Sizing: the Result step gained a Trays section. Each tray is listed with its own contents, width used, free width, occupancy bar and load per metre, plus its tier height in a stack.
+- The cables are now laid out tray by tray in the order they were entered, each tray filled before the next is started, instead of being assumed to split evenly. The load check now uses the heaviest tray rather than the average, so a multi-tray route is checked against the tray that actually carries the most.
+- The Excel export carries the per-tray breakdown.
+- The Light theme has been removed. Navy, Discipline and Dark remain; anyone who had Light selected falls back to Navy.
+
+## V3.16 — Discipline theme
+- A fourth theme, Discipline, sits alongside Light, Navy and Dark. The existing three are unchanged.
+- Discipline colour-codes the tools by family: Sizing steel blue, Analysis green, Protection red, Reference brown. Sizing sits on a steel blue rather than the navy ink, so the accent stays distinct from body text. On Home each tool carries its family colour as a left spine; inside a tool the family colour becomes the accent, so step markers, primary buttons and section labels follow it, and a spine down the left edge of the screen says which family you are in.
+- A family key appears under the theme picker while Discipline is selected.
+
+## V3.15 — Help, worked cases and consistency audit
+- Cable Tray Sizing now has the same Help sheet as every other tool: How to use, Basis (every formula in the order applied) and Assumptions, which names each placeholder figure explicitly — the estimated cable weight, the estimated tray self weight, the default allowable load at span, and the fact that rows added by diameter or by band are weighted as armoured.
+- Cable Tray Sizing gained Save Project and History, and ships with two seeded worked cases: an MCC-13 LV feeder tray in a single layer, and an 11 kV three-core route at one-diameter spacing.
+- Glands & Lugs has its own Help topic and Basis / Assumptions sheet, reached from a Help button on the Glands tab of Libraries. It records the COMET catalogue and DIN 46235 as the sources, and notes that the 225 and 625 mm² rows come through from the catalogue as printed.
+- Home Help gained topics for Cable Tray Sizing and Glands & Lugs, in the same order as the home screen.
+- Generator Operating Point: the motor's running load on the machines is now its electrical input, kW / η, matching Transformer Sizing, Motor Starting and Cable Sizing. It was previously the shaft kW, which understated the running load by the efficiency.
+- Help corrections: the cable voltage-drop formula now shows the parallel-runs divisor the tool applies; two Help topics were renamed to match the home screen ("RoCoF and Nadir Frequency", "Generator Operating Point").
+- Removed an empty seeded case from Switchgear Sizing history that carried a board tag and nothing else.
 
 ## V3.14 — Lug and gland library, Cable Tray Sizing
 - New "Lugs & Glands" library. Pick armoured or un-armoured and a core group, then each cable row expands to the lugs and the gland for that cable: lug bore, palm width, length and stud options, and the gland's double-compression weatherproof and flameproof codes, entry thread, single-compression heavy and medium duty codes and nipple entry. Gland data is transcribed from the COMET cable gland catalogue; lugs follow DIN 46235. Each table exports to Excel.

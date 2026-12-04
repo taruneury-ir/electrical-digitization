@@ -3,10 +3,21 @@ branch: main
 path: docs/
 
 ## Last sync
-date: 2026-11-16T00:00:00Z
+date: 2026-12-04T00:00:00Z
 commit: (unknown — repository not connected)
 
 ### Updated in this project
+- App version V3.18: scaled tray cross-section at the head of the Trays section (wall, side rails, cables at real diameter and position, stacked tiers, clearance and tier dimensions). Service-worker cache `electrical-tools-gh-v3-18-0`.
+- App version V3.17: Cable Tray Sizing Result gained a Trays section (per-tray contents, width used, free width, occupancy and load, with tier heights); cables are now packed tray by tray in entry order and the load check uses the heaviest tray. Light theme removed — Navy, Discipline and Dark remain. Service-worker cache `electrical-tools-gh-v3-17-0`.
+- App version V3.16: added the Discipline theme (family colour coding by tool: Sizing steel blue, Analysis green, Protection red, Reference brown). Light, Navy and Dark are unchanged. Service-worker cache `electrical-tools-gh-v3-16-0`.
+- App version V3.15; service-worker cache `electrical-tools-gh-v3-15-0`. Deploy bundle rebuilt (docs/app.html, deploy/app.html).
+- Cable Tray Sizing brought to parity with the other tools: Help sheet (How to use / Basis / Assumptions), Save Project, History, and two seeded worked cases.
+- Glands & Lugs gained its own Help topic and Basis / Assumptions sheet, opened from the Glands tab of Libraries.
+- Generator Operating Point now takes the motor's running load as kW / η, matching the other tools; Help basis updated.
+- Help corrections: parallel-runs divisor in the cable voltage-drop formula, two topic titles realigned to the home screen, and an empty seeded Switchgear case removed.
+
+## Sync history
+### Updated in this project (V3.13 and earlier)
 - App version V3.13; service-worker cache `electrical-tools-gh-v3-13-0`.
 - Cable Sizing Sensitivity rebuilt: headroom bars, a solved "how far before it fails" table ranked tightest-first, and one slider at a time via a chip row.
 - Breaking-point search memoised off the entered case; slider drag cost down from 64 ms to 5.5 ms per frame.
@@ -82,6 +93,8 @@ commit: (unknown — repository not connected)
 | Motor Starting Voltage Drop (incl. Reverse) | VDMAppM.dc.html |
 | Arc Flash Estimator | ArcFlashM.dc.html, protlib.js |
 | Protection Coordination | ProtCoordM.dc.html, protlib.js |
-| Libraries / Protection Settings | LibraryM.dc.html |
-| Help | HelpM.dc.html |
+| Cable Tray Sizing | TrayAppM.dc.html, glandlib.js, engine.js |
+| Libraries / Protection Settings / Glands & Lugs | LibraryM.dc.html, glandlib.js |
+| Help (home topics) | HelpM.dc.html |
+| Help (per tool: use / basis / assumptions) | HelpSheet.dc.html |
 | Offline PWA | docs/app.html, docs/index.html, docs/sw.js, docs/manifest.json |
