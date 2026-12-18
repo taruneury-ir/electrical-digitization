@@ -1,10 +1,13 @@
 # Electrical Engineering Suite — change log
 
-App version V3.23 · service-worker cache `electrical-tools-gh-v3-23-0`
+App version V3.24 · service-worker cache `electrical-tools-gh-v3-24-0`
+
+## V3.24 — Credits wording
+- The terms now carry a Credits clause: "Concept and development: Tarun Goel and Shashank Kanade, COE-ELE, IR." Interactive Settings → About reads "Concept and development" with "Tarun Goel · Shashank Kanade" beneath. The names appear only in the terms and About; the LICENSE file names COE-ELE, IR alone.
 
 ## V3.23 — Terms at launch, project export and import
 - The terms of use open every time the app is launched and must be accepted with the Accept button before it can be used; there is no way to dismiss them without accepting. Within the same launch they stay reachable from Terms (Classic) or Settings (Interactive) with a Close button.
-- Ownership in the terms, report footers, file headers and page metadata is COE-ELE, IR. The terms and the Interactive About section name the inventors, Tarun Goel and Shashank Kanade. Licence queries go to COE-ELE, IR; the personal LinkedIn links beside "Developed by" are removed.
+- Ownership in the terms, report footers, file headers and page metadata is COE-ELE, IR. The terms and the Interactive About section credit Tarun Goel and Shashank Kanade. Licence queries go to COE-ELE, IR; the personal LinkedIn links beside "Developed by" are removed.
 - Interactive: Export and Import are explicit. Export saves a project as one file (or opens the share sheet on a phone); Import on the Projects page reads that file on any device. Every calculation in it is added to its tool's History on that device, so it appears in both themes. Importing the same file twice does not duplicate calculations.
 - Interactive: the colour dots are on the Settings page only. Home keeps the Classic / Interactive theme switch.
 - Classic: the Themes buttons show just Classic and Interactive.
