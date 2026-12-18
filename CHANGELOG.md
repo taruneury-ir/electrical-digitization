@@ -1,8 +1,9 @@
 # Electrical Engineering Suite — change log
 
-App version V3.24 · service-worker cache `electrical-tools-gh-v3-24-0`
+App version V3.24 · service-worker cache `electrical-tools-gh-v3-24-1`
 
 ## V3.24 — Credits wording
+- The app now checks for the newest files every time it opens, so a new upload shows straight away instead of after the host's 10-minute cache. Saved copies are used only offline.
 - The terms now carry a Credits clause: "Concept and development: Tarun Goel and Shashank Kanade, COE-ELE, IR." Interactive Settings → About reads "Concept and development" with "Tarun Goel · Shashank Kanade" beneath. The names appear only in the terms and About; the LICENSE file names COE-ELE, IR alone.
 
 ## V3.23 — Terms at launch, project export and import

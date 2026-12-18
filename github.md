@@ -7,7 +7,7 @@ date: 2026-12-04T00:00:00Z
 commit: (unknown — repository not connected)
 
 ### Updated in this project
-- App version V3.24: credits read "Concept and development: Tarun Goel and Shashank Kanade, COE-ELE, IR" in the terms and Interactive About. Service-worker cache `electrical-tools-gh-v3-24-0`.
+- App version V3.24: credits read "Concept and development: Tarun Goel and Shashank Kanade, COE-ELE, IR" in the terms and Interactive About. Service-worker cache `electrical-tools-gh-v3-24-1`; always fetches the newest files on open.
 - App version V3.23: terms shown at every launch with a mandatory Accept; owner COE-ELE, IR; project Export and Import (imported calculations join each tool History in both themes); colour dots only in Interactive Settings; Classic Themes buttons label-only. Service-worker cache `electrical-tools-gh-v3-23-0`.
 - App version V3.18: scaled tray cross-section at the head of the Trays section (wall, side rails, cables at real diameter and position, stacked tiers, clearance and tier dimensions). Service-worker cache `electrical-tools-gh-v3-18-0`.
 - App version V3.17: Cable Tray Sizing Result gained a Trays section (per-tray contents, width used, free width, occupancy and load, with tier heights); cables are now packed tray by tray in entry order and the load check uses the heaviest tray. Light theme removed — Navy, Discipline and Dark remain. Service-worker cache `electrical-tools-gh-v3-17-0`.
