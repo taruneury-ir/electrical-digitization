@@ -1,6 +1,11 @@
 # Electrical Engineering Suite — change log
 
-App version V3.24 · service-worker cache `electrical-tools-gh-v3-24-1`
+App version V3.25 · service-worker cache `electrical-tools-gh-v3-25-0`
+
+## V3.25 — Classic home, grouped launcher
+- The Classic home now groups the tools under Sizing, Analysis and Protection, each heading in its family colour with a tool count, and shows them as equal tiles three to a row (more columns on a tablet). Icons take the family colour in every colour theme, with lighter shades in Dark.
+- Libraries are a three-column block, Help is a single bar, and the Classic / Interactive switch sits beside the colour dots, so the whole home fits on one phone screen. The header is more compact.
+- RoCoF and Nadir Frequency, when unlocked, appears as a tile under Analysis and the count shows 4.
 
 ## V3.24 — Credits wording
 - The app now checks for the newest files every time it opens, so a new upload shows straight away instead of after the host's 10-minute cache. Saved copies are used only offline.

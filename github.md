@@ -7,6 +7,7 @@ date: 2026-12-04T00:00:00Z
 commit: (unknown — repository not connected)
 
 ### Updated in this project
+- App version V3.25: Classic home is a grouped launcher (Sizing, Analysis, Protection headings in family colours; equal tiles three to a row; libraries, Help, theme switch and colour dots on one screen). Service-worker cache `electrical-tools-gh-v3-25-0`.
 - App version V3.24: credits read "Concept and development: Tarun Goel and Shashank Kanade, COE-ELE, IR" in the terms and Interactive About. Service-worker cache `electrical-tools-gh-v3-24-1`; always fetches the newest files on open.
 - App version V3.23: terms shown at every launch with a mandatory Accept; owner COE-ELE, IR; project Export and Import (imported calculations join each tool History in both themes); colour dots only in Interactive Settings; Classic Themes buttons label-only. Service-worker cache `electrical-tools-gh-v3-23-0`.
 - App version V3.18: scaled tray cross-section at the head of the Trays section (wall, side rails, cables at real diameter and position, stacked tiers, clearance and tier dimensions). Service-worker cache `electrical-tools-gh-v3-18-0`.

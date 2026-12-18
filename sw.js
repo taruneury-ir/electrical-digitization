@@ -1,4 +1,4 @@
-const C='electrical-tools-gh-v3-24-1';
+const C='electrical-tools-gh-v3-25-0';
 const F=['./','./index.html','./app.html','./manifest.json','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
 /* Always check the server for the newest files (a quick "not modified" when nothing changed),
    so a new upload shows on the next open instead of after the host's 10-minute cache.
