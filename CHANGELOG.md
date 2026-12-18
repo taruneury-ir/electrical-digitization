@@ -1,6 +1,38 @@
 # Electrical Engineering Suite — change log
 
-App version V3.18 · service-worker cache `electrical-tools-gh-v3-18-0`
+App version V3.22 · service-worker cache `electrical-tools-gh-v3-22-0`
+
+## V3.22 — Interactive by default
+- The app now opens in the Interactive theme. Anyone who has chosen Classic keeps Classic.
+- Interactive Home has a Classic theme / Interactive theme switch at the bottom, above the colour dots, as well as in Settings.
+- The Netlify copy of the app has a navy icon, so it can sit beside the GitHub copy (red icon) on the same phone and be told apart. The app itself is identical.
+- Install details: the app description now credits COE-ELE, IR and lists every tool, and the installed app can rotate, so tablets can use the landscape split view.
+
+## V3.21 — Dark fixes, Classic and Interactive themes
+- Dark colours: text on tinted backgrounds is readable again. Selecting a theme or option, the hover on Home tiles, warning tags and highlighted chips had been drawing pale tints under pale text; Dark now keeps its own tint colours throughout.
+- Also fixed for Dark: the selected cable size chip in Lugs & Glands and Cable Tray Sizing, the single-line diagram and voltage profile in the Motor Starting report, and the time-current chart in Protection Coordination, which is now always drawn on a white plot panel with dark labels.
+- Protection Coordination report: the FAIL verdict in the Device pairs table was white on white in every colour scheme. The Result step's Next button now leads to Export, as in the other tools.
+- Layouts are now called Themes: Classic (the original single home screen) and Interactive (tabs, projects and tablet split view).
+- The colour picker section is gone. Three small colour dots at the bottom of Home (and of Settings in Interactive) switch between Navy, Discipline and Dark.
+
+## V3.20 — Interactive theme (introduced as Theme B)
+- Two layouts. Theme A is the existing single home screen. Theme B is new: switch between them on the Theme A home (Layout) or in Theme B's Settings. Tools, saved studies and libraries are shared by both.
+- Theme B on a phone: a tab bar with Home, Tools, Projects, Libraries and Settings. Home greets you, searches tools, studies and projects in one field, shows the current project, four pinned favourites and the last studies you saved. Tools are grouped by family; the star pins a tool to Home.
+- Projects: create one per job. While a project is current, every study saved with Save Project in any tool is filed in it. A project lists its studies by tool; tap one to open the tool with that study loaded, or move it to another project. Studies saved with no current project and the worked examples have their own lists.
+- Share a project as one file (.ees.json) through the phone's share sheet, and Receive it on another phone or tablet, which adds the project and all its studies.
+- Theme B on a tablet: a sidebar replaces the tab bar, and every tool opens in split view with the step being edited on the left and the result on the right, updating as you type. In portrait the sidebar steps aside while a tool is open so the split still fits.
+- Theme B gives the tools system type, softer dividers, rounded controls and translucent bars, in Navy, Discipline and Dark.
+- Back navigation no longer drops out of the app after leaving and returning to Home.
+
+## V3.19 — Consistent controls, Back navigation
+- Cable Tray Sizing now works like the other tools: Help and Reset at the top, Calculate / Export / History at the bottom, a result strip above Back and Next, and an Export tab with Detailed and 1-page PDF reports, Excel workbook and Share summary.
+- Sensitivity moved from the step strip at the top to the bottom bar, directly after Calculate, in Cable Sizing, Transformer Sizing, Motor Starting Voltage Drop, Short Circuit and Transient Analysis.
+- Each Sensitivity page opens with short How to use instructions.
+- The Cable Library button was removed from Cable Sizing and Motor Starting Voltage Drop; the cable library stays on the Home screen under Libraries.
+- The device or browser Back button now steps back through the app (steps, tabs, open sheets, then Home) instead of closing it. Back on Home closes the app as before.
+- Home: the library buttons no longer show row counts.
+- Credits read "Developed by COE-ELE, IR" on screens, reports, workbooks and shared summaries.
+- Export options use the same icons in every tool.
 
 ## V3.18 — Tray cross-section
 - The Trays section now opens with a scaled cross-section looking along the route: the wall, the side rails, each cable drawn at its real diameter in its real position, stacked tiers, the wall clearance and the tier spacing. Spaced groups show the one-diameter gap between cables.

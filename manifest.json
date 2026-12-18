@@ -1,12 +1,12 @@
 {
   "name": "Electrical Engineering Suite",
   "short_name": "EES",
-  "description": "EES · Electrical Engineering Suite — Design. Calculate. Analyse. Cable Sizing, Transformer Sizing, Switchgear Sizing, CPP Sizer, Generator Operating Point Verification, Generator Transient Frequency and Motor Starting Voltage Drop. Developed by Tarun Goel.",
+  "description": "EES · Electrical Engineering Suite — Design. Calculate. Analyse. Cable, transformer, switchgear, cable tray and CPP sizing; generator operating point, transient analysis and motor starting voltage drop; short circuit, arc flash and protection coordination. Developed by COE-ELE, IR.",
   "start_url": "./index.html",
   "scope": "./",
   "id": "./",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "background_color": "#f3f2f2",
   "theme_color": "#201e1d",
   "icons": [
