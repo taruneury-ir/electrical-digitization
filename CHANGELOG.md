@@ -1,6 +1,50 @@
 # Electrical Engineering Suite — change log
 
-App version V3.25 · service-worker cache `electrical-tools-gh-v3-25-0`
+App version V3.31 · service-worker cache `electrical-tools-gh-v3-31-0`
+
+## V3.31 — Folders open like iPhone folders
+- Interactive Tools: tapping a folder's name, its “+3 more” corner or its empty space opens the folder the iPhone way. It grows out of the folder on the page over a blurred background, the icons pop in one after another with their names, and it shrinks back into the folder when you tap outside or press Escape.
+- Tap an icon in the open folder to start the tool; touch and hold for quick actions. Show as list gives the old list with descriptions and Favourites stars.
+- Keyboard and screen readers: the open folder is a dialog, focus starts on the first tool, stays inside until it closes, and returns to the folder's name. Android Back closes it. With Reduce Motion on it opens and closes without the zoom.
+
+## V3.30 — Names under the tool icons
+- Interactive Tools: every large icon in a folder carries a short name beneath it (Cable, Transformer, Switchgear, Cable Tray, CPP, Battery, Generator, Transient, Motor Start, Short Circuit, Arc Flash, Coordination; Cables, Generators, Transformers, Motors, Lugs & Glands, Protection; Help, References, How to). The small icons in a folder are summed up as “+3 more” and open the full list.
+- The Favourites widget on Home shows the same short names under its four icons.
+- Learn gains a How to icon that opens Library → How to.
+- Screen readers hear the full tool name, which always contains the short name shown.
+
+## V3.29 — How to
+- Interactive Home has a How to widget, in the spirit of the iPhone Tips widget: one short how-to at a time, picked at random from 100, changing every 15 seconds while Home is on screen (pause button; it stays still with Reduce Motion) and on every return to Home. The shuffle button shows another at once.
+- Each how-to opens to three or four plain steps, a Try this box with real numbers or a shipped worked case, and one button that does it: opens the tool, loads the named worked example, fills the Quick check, opens a library, starts a new project, and so on. Trying one ticks it off; progress shows as “n of 100 tried”.
+- The 100 cover Getting started (14), Projects (12), Sizing (34), Analysis (14), Protection (14), Libraries (8) and Know-how (4). All are listed in Library → How to, grouped by category with ticks, plus Surprise me.
+- Worked examples can be opened by name from outside a tool, including before the tool has been opened on that phone.
+
+## V3.28 — Interactive in the Apple style, References
+- Interactive Home is a set of widgets: Continue (the last tool used with its last result and verdict, or the last saved study), the current project with a ring of tools used, four Favourites, and a Quick check that turns kW, volts, PF and efficiency into three-phase amps. Saves and imports confirm with a black pill at the top of the screen.
+- The tab bar floats as a translucent bar (Home, Tools, Projects, Library) with Search as its own round button. Settings opens from the round icon at the top right and closes with Done.
+- Tools is laid out like the App Library: folders for Suggestions, Sizing, Analysis, Protection, Libraries and Learn. Tap an icon to open the tool, tap a folder name for the full list with Favourites stars, and touch and hold (or right-click) any tool for New study, its last study, the worked example, How it works, and Favourites.
+- Tool screens in Interactive: a navigation bar with a text Back button naming where you came from, the steps as a segmented control, grey section headings, iOS segmented options, the result as a sheet above a floating tab bar (tap it or swipe it up for the Result step).
+- Projects work like the Files app: search, pinned projects as cards, folder icons in the project colour, swipe left for Export and Delete, touch and hold for Open, Make current, Pin, Export, Rename and Delete.
+- Settings follows iOS Settings: grouped rows with coloured icons for Theme, Colours, Projects and studies, Export everything (every project and loose study in one file; Import puts each project back), Help, References, Terms and Version.
+- iPad in landscape: sidebar, project list and the open study side by side.
+- References: one page listing every standard, manufacturer data sheet and company guideline the tools use, with what each tool takes from it, links to the published battery data sheets, a By tool view and a search. In Interactive it is the References tab of Library (also in Search and Settings); in Classic it sits beside Help on the home screen.
+- Glass falls back to solid where a phone cannot blur or the person has asked for reduced transparency; motion respects Reduce Motion.
+
+## V3.27 — Sourced battery data, Classic list and tab views
+- Battery Sizing now runs on published manufacturer data instead of typical curves: Saft SBLE, SBM and SBH (Ni-Cd L, M, H) and HBL KBM, all after prolonged float charge at 20 °C, as IEEE 1115 requires for float service; Exide Marathon L (VRLA 2 V), EnerSys PowerSafe SBS (VRLA 12 V block) and Exide Classic OPzS (vented tubular), constant-current at 20 °C. Each type names its source and reference cell; supplier Kt entries still scale the curve.
+- HBL KBM uses HBL's own float data at 1.10 and 1.14 V/cell; its 1.00 and 1.05 V/cell rows follow the Saft SBM float shape, calibrated to HBL's sizing sheet (Kt 1.2478 at 60 min, 1.022 V/cell).
+- End voltages above the published range (Ni-Cd above 1.14 V/cell, lead-acid above 1.90) are flagged CHECK, because the Ah would be understated; Cell count options show the cell count that brings the end voltage back into the data.
+- Lead-acid temperature correction follows IEEE 485 Table 1, referred to the 20 °C data. Default load window is now 93.5–121 V (−15 / +10 %).
+- Classic home: a Home view switch at the top chooses List view (the V3.24 full-width rows) or Tab view (the grouped tiles). The choice is remembered on the device.
+
+## V3.26 — Battery Sizing (new tool)
+- New Sizing tool: station battery Ah by the IEEE section method — IEEE 1115 for Ni-Cd (pocket plate L, M, H) and IEEE 485 for lead-acid (VRLA, vented tubular). Four steps: System, Loads, Factors, Result, with Sensitivity, Export (detailed and 1-page PDF, workbook, share) and History, in both themes and in the tablet split view.
+- Voltage window first: cells from the maximum load voltage and float, end voltage per cell from the minimum load voltage plus cable drop, and checks on float and boost. Boost above the load maximum is flagged with the remedies.
+- Duty cycle from a load list (first minute, whole duty, last minute, random, custom periods) or from a UPS rating / vendor battery current. Electronic loads are taken at minimum voltage, coils and lamps at nominal, converters at output ÷ efficiency.
+- Typical Kt and temperature data built in; vendor Kt entries scale the curve. Required Ah = max section × design margin × ageing, then the next larger standard cell (never the smaller). A vendor's proposed cell is checked against it.
+- Also reports cell-count options (more cells with dropping diodes), charger rating, and battery-room ventilation to IEC 62485-2.
+- Worked examples: the IEFCL3 Ammonia/Urea 110 V DC duty cycle and the CB-UPS-301 battery, as offered and with the corrected basis.
+- Classic home: Battery Sizing joins Sizing (six tiles). Interactive: listed under Sizing, searchable and filed into projects.
 
 ## V3.25 — Classic home, grouped launcher
 - The Classic home now groups the tools under Sizing, Analysis and Protection, each heading in its family colour with a tool count, and shows them as equal tiles three to a row (more columns on a tablet). Icons take the family colour in every colour theme, with lighter shades in Dark.

@@ -7,6 +7,12 @@ date: 2026-12-04T00:00:00Z
 commit: (unknown — repository not connected)
 
 ### Updated in this project
+- App version V3.31: Interactive Tools folders open like iPhone folders (zoom from the folder, icons pop in with names, zoom back on close). Service-worker cache `electrical-tools-gh-v3-31-0`.
+- App version V3.30: short names under every tool icon in the Interactive Tools folders and the Favourites widget; How to added to the Learn folder. Service-worker cache `electrical-tools-gh-v3-30-0`.
+- App version V3.29: How to widget on Interactive Home (100 hands-on how-tos, rotating at random, each with steps, a worked example and a one-tap Try it), all listed in Library → How to. Service-worker cache `electrical-tools-gh-v3-29-0`.
+- App version V3.28: Interactive theme rebuilt in the Apple style (widget Home, floating tab bar with Search, App Library tools with touch-and-hold actions, iOS-style tool screens with a result sheet, Files-style Projects with pin and swipe, iOS-style Settings with Export everything, iPad three columns); new References page in both themes. Service-worker cache `electrical-tools-gh-v3-28-0`.
+- App version V3.27: Battery Sizing on published manufacturer data (Saft SBLE/SBM/SBH, HBL KBM, Exide Marathon L, EnerSys PowerSafe SBS, Exide Classic OPzS); Classic home List view and Tab view switch. Service-worker cache `electrical-tools-gh-v3-27-0`.
+- App version V3.26: new Battery Sizing tool (IEEE 1115 Ni-Cd / IEEE 485 lead-acid): voltage window and cell count, duty cycle from a DC load list or UPS, typical Kt with vendor override, next larger cell, vendor-cell check, cell-count options, charger and IEC 62485-2 ventilation. Service-worker cache `electrical-tools-gh-v3-26-0`.
 - App version V3.25: Classic home is a grouped launcher (Sizing, Analysis, Protection headings in family colours; equal tiles three to a row; libraries, Help, theme switch and colour dots on one screen). Service-worker cache `electrical-tools-gh-v3-25-0`.
 - App version V3.24: credits read "Concept and development: Tarun Goel and Shashank Kanade, COE-ELE, IR" in the terms and Interactive About. Service-worker cache `electrical-tools-gh-v3-24-1`; always fetches the newest files on open.
 - App version V3.23: terms shown at every launch with a mandatory Accept; owner COE-ELE, IR; project Export and Import (imported calculations join each tool History in both themes); colour dots only in Interactive Settings; Classic Themes buttons label-only. Service-worker cache `electrical-tools-gh-v3-23-0`.
