@@ -1,6 +1,21 @@
 # Electrical Engineering Suite — change log
 
-App version V3.31 · service-worker cache `electrical-tools-gh-v3-31-0`
+App version V3.34 · service-worker cache `electrical-tools-gh-v3-34-0`
+
+## V3.34 — Starter projects
+- The app now ships with the IFL-3 and ASU-3 MOTOR projects and their 12 studies, plus the unfiled study 52-F3 vs 52-INC · FAIL, as in the project file of 23 Dec 2026. They are added once on each device, merged by name: a device that already has them gains nothing twice, and a project deleted later does not come back.
+- A worked example filed into a project now stays in the project; refreshing the worked examples no longer removes it or adds a second copy.
+
+## V3.33 — One bottom bar
+- The Classic Tab view bottom bar (Classic / Interactive switch with the three colour dots on one row, then Developed by COE-ELE, IR and Terms · version) is now also the bottom bar of the Classic List view and of Interactive Home. The colour dots stay in Interactive Settings as well.
+
+## V3.32 — Sharper icons, iPhone-style motion, Tools list, one theme switch
+- Interactive icons are drawn at whole-pixel sizes (56 px icons, 32 px symbols, slightly heavier strokes) and nothing is left on a scaled layer after an animation, so icons and names stay sharp. Icon names are 12 px medium; the Favourites widget lets a long name wrap to two lines instead of cutting it.
+- Motion follows the iPhone navigation curve: a tool or project slides in from the right while the page behind slides a little to the left and dims, and both slide back on Back; the page you came from keeps its scroll position. Sheets rise from the bottom and slide away when closed; menus, folders and icons settle smoothly; icons and cards press in slightly under the finger. Reduce Motion turns all of it off.
+- Interactive Tools has a Folders / List switch. List shows every tool by family with its description and a Favourites star; the choice is remembered on the device.
+- The Classic / Interactive switch is the same everywhere: the Interactive segmented control, labelled Classic and Interactive, on Interactive Home, in Interactive Settings and on the Classic home in both List and Tab views.
+- Classic List view: Protection Settings sits beside Lugs & Glands in the Libraries grid; tool rows are a little shorter.
+- Classic Tab view: more space between the Sizing, Analysis, Protection and Libraries sections.
 
 ## V3.31 — Folders open like iPhone folders
 - Interactive Tools: tapping a folder's name, its “+3 more” corner or its empty space opens the folder the iPhone way. It grows out of the folder on the page over a blurred background, the icons pop in one after another with their names, and it shrinks back into the folder when you tap outside or press Escape.

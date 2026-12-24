@@ -7,6 +7,9 @@ date: 2026-12-04T00:00:00Z
 commit: (unknown — repository not connected)
 
 ### Updated in this project
+- App version V3.33: the same bottom bar (theme switch, colour dots, Developed by and Terms) on the Classic Tab view, Classic List view and Interactive Home. Service-worker cache `electrical-tools-gh-v3-33-0`.
+- App version V3.34: ships with the IFL-3 and ASU-3 MOTOR starter projects and their studies (project file of 23 Dec 2026), added once per device without duplicates. Service-worker cache `electrical-tools-gh-v3-34-0`.
+- App version V3.32: sharper Interactive icons, iPhone-style push, sheet and press motion, Tools Folders / List switch, one Classic / Interactive switch design everywhere, Classic library and spacing tweaks. Service-worker cache `electrical-tools-gh-v3-32-0`.
 - App version V3.31: Interactive Tools folders open like iPhone folders (zoom from the folder, icons pop in with names, zoom back on close). Service-worker cache `electrical-tools-gh-v3-31-0`.
 - App version V3.30: short names under every tool icon in the Interactive Tools folders and the Favourites widget; How to added to the Learn folder. Service-worker cache `electrical-tools-gh-v3-30-0`.
 - App version V3.29: How to widget on Interactive Home (100 hands-on how-tos, rotating at random, each with steps, a worked example and a one-tap Try it), all listed in Library → How to. Service-worker cache `electrical-tools-gh-v3-29-0`.
